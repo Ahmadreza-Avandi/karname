@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>کارنامه دروس پودمانی</title>
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 12px;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #000;
+            direction: rtl;
+            padding: 0;
+            margin: 0;
+            font-size: 11px;
+        }
+        
+        .header-box {
+            text-align: center;
+            border: 1.5px solid #000;
+            padding: 6px;
+            margin-bottom: 8px;
+        }
+        
+        .header-box h1 {
+            margin: 0 0 5px 0;
+            font-size: 15px;
+        }
+        
+        .student-details {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 5px;
+            font-size: 9px;
+            /* کادر ضخیم و پررنگ دور تا دور جدول اصلی */
+            border: 2px solid #000;
+        }
+        
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 2px 3px;
+            text-align: center;
+            font-size: 9px;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+        
+        .course-title {
+            background-color: #fafafa;
+            font-weight: bold;
+            vertical-align: middle;
+            width: 25%;
+            font-size: 9px;
+        }
+        
+        .status-pass {
+            color: green;
+            font-weight: bold;
+        }
+        
+        .status-fail {
+            color: red;
+            font-weight: bold;
+        }
+        
+        .total-row {
+            background-color: #e9e9e9;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        /* Thicker separators between courses: every 5th row in tbody */
+        
+        tbody tr:nth-of-type(5n) td {
+            border-bottom: 3px solid #000;
+        }
+        /* Zebra striping for score rows: alternate white and a light gray */
+        
+        tbody tr:nth-of-type(odd) td {
+            background-color: #ffffff;
+        }
+        
+        tbody tr:nth-of-type(even) td {
+            background-color: #f3f3f3;
+        }
+        /* Keep the course title cell background consistent */
+        
+        .course-title {
+            background-color: #fafafa !important;
+        }
+        /* Ensure total-row styling is preserved over zebra rules */
+        
+        .total-row td {
+            background-color: #e9e9e9 !important;
+        }
+        
+        .footer {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-around;
+            font-size: 11px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header-box">
+        <h1>هنرستان جوار شرکت پالایش نفت بندرعباس</h1>
+        <div class="student-details">
+            <div>هنرجو: آراد ماندگاري</div>
+            <div>کد ملی: 3382011891</div>
+            <div>پایه و رشته: دهم شبکه</div>
+            <div>رتبه: 8 از 28</div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 35%;">نام درس</th>
+                <th style="width: 45%;">پودمان‌ها</th>
+                <th style="width: 20%;" colspan="2">نمره و وضعیت</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td rowspan="5" class="course-title">نصب وراه اندازی سیستم های رایانه ای</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">18</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>18.25</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>17.75</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>19.50</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">اراِئه دهنده خدمات رایانه ای</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">19.75</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>19.75</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>19</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>19.50</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>19.50</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">دانش فنی پایه</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">15</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>19</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">نقشه کشی فنی رایانه ای</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">18</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>16</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>16</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>18</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>18</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">الزامات محیط کار</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">19</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>17</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>17</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>20</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">ریاضی 1</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">13</td>
+                <td style="width: 10%;" class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>19</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>19.50</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>17</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>16</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="course-title">فیزیک</td>
+                <td>پودمان ۱</td>
+                <td style="width: 10%;">6</td>
+                <td style="width: 10%;" class="status-fail">
+                    مردود
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۲</td>
+                <td>17.50</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۳</td>
+                <td>17</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۴</td>
+                <td>18</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            <tr>
+                <td>پودمان ۵</td>
+                <td>16</td>
+                <td class="status-pass">
+                    قبول
+                </td>
+            </tr>
+            
+
+            <tr class="total-row">
+                <td colspan="2">معدل کل</td>
+                <td colspan="2">18.35</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        <div>امضا مدیر هنرستان</div>
+    </div>
+
+</body>
+
+</html>
